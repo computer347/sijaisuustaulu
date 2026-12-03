@@ -1,6 +1,6 @@
 # Sijaisuustaulu (demo)
 
-[![CI](https://github.com/computer347/sijaisuustaulu/actions/workflows/ci.yml/badge.svg)](https://github.com/computer347/sijaisuustaulu/actions/workflows/ci.yml)
+**Kokeile demoa:** https://sijaisuustaulu.vercel.app (ei kirjautumista, kuvitteellinen data)
 
 Selainpohjainen minidemo siivouspalvelun työnjohdolle: **kun vakiosiivooja sairastuu, koko päivän käynnit katetaan parissa minuutissa.** Jokaiselle sijaisehdotukselle näytetään perustelut, ja jokaiselle asiakkaalle syntyy valmis viesti.
 
